@@ -1,5 +1,5 @@
 ### Home
-* [home](https://github.com/eGovFramework/egovframe-enterprise-business-template/wiki)
+* [home](https://github.com/eGovFramework/egovframe-simple-homepage-template/wiki)
 
 ### 기술 문서
 * [context *.xml 주요 설정](https://github.com/eGovFramework/egovframe-simple-homepage-template/wiki/context-*.xml-%EC%A3%BC%EC%9A%94-%EC%84%A4%EC%A0%95)
